@@ -7,7 +7,7 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-clandestine07-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/clandestine07/)
 
 <p align="center">
-  <img src="./profile/most-used-languages.svg" alt="Most used languages" />
+  <img src="./most-used-languages.svg" alt="Most used languages" />
 </p>
 
 ## About me
