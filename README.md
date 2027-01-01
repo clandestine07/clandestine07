@@ -1,6 +1,6 @@
 # Hi, I'm Abhimanyu Kumar
 
-**Azure DevOps Engineer · Backend Developer**
+**Azure DevOps Engineer**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhimanyu%20Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhimanyu7/)
 [![Email](https://img.shields.io/badge/Email-abhimanyu.verse@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhimanyu.verse@gmail.com)
