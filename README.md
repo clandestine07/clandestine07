@@ -14,7 +14,7 @@
 
 I'm an Azure DevOps Engineer and having experience in backend development. I like working close to production: live incidents, KQL, logs and traces, root cause analysis, releases, and the backend code behind the alerts.
 
-Outside work I build full-stack projects with TypeScript, Express, PostgreSQL and Docker. Right now I'm building [Kaze Movies](https://github.com/clandestine07/kaze-movies) ([live](https://kaze-movies.onrender.com)), a movie discovery and watchlist app with taste matching, explainable recommendations and an AI copilot, and [Meet Buddy](https://github.com/clandestine07/Meet-Buddy), a real-time video meeting platform.
+Outside work I build full-stack projects with TypeScript, Express, PostgreSQL and Docker. Right now I'm building [Kaze Movies](https://github.com/clandestine07/kaze-movies) ([live](https://kaze-movies.onrender.com)), a movie discovery and watchlist app with taste matching, explainable recommendations and an AI copilot.
 
 I'm most interested in reliable systems: clear APIs, deployments with rollback, monitoring and tools.
 
