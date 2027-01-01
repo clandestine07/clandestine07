@@ -4,7 +4,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhimanyu%20Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhimanyu7/)
 [![Email](https://img.shields.io/badge/Email-abhimanyu.verse@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhimanyu.verse@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-clandestine07-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/clandestine07/)
 
 <p align="center">
   <img src="./most-used-languages.svg" alt="Most used languages" />
