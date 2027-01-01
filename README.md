@@ -6,13 +6,17 @@
 [![Email](https://img.shields.io/badge/Email-abhimanyu.verse@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhimanyu.verse@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-clandestine07-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/clandestine07/)
 
+<p align="center">
+  <img src="./profile/most-used-languages.svg" alt="Most used languages" />
+</p>
+
 ## About me
 
-I'm an Azure DevOps Engineer at TCS and a backend developer. I like working close to production: live incidents, KQL, logs and traces, root cause analysis, releases, and the backend code behind the alerts.
+I'm an Azure DevOps Engineer and having experience in backend development. I like working close to production: live incidents, KQL, logs and traces, root cause analysis, releases, and the backend code behind the alerts.
 
 Outside work I build full-stack projects with TypeScript, Express, PostgreSQL and Docker. Right now I'm building [Kaze Movies](https://github.com/clandestine07/kaze-movies) ([live](https://kaze-movies.onrender.com)), a movie discovery and watchlist app with taste matching, explainable recommendations and an AI copilot, and [Meet Buddy](https://github.com/clandestine07/Meet-Buddy), a real-time video meeting platform.
 
-I'm most interested in reliable systems: clear APIs, deployments with rollback, monitoring that tells the truth, and tools that make on-call life easier.
+I'm most interested in reliable systems: clear APIs, deployments with rollback, monitoring and tools.
 
 ## Skills
 
@@ -47,10 +51,7 @@ I'm most interested in reliable systems: clear APIs, deployments with rollback, 
 ![Radix UI](https://img.shields.io/badge/Radix%20UI-161618?style=flat-square&logo=radixui&logoColor=white)
 
 ## Interests
-
-- Incident response, on-call and learning from post-incident reviews
 - Reliable backend systems: APIs, databases, authentication and security
 - CI/CD, infrastructure as code and safe release automation
 - Observability: logs, traces, metrics and dashboards
 - Building side projects, especially with AI-assisted features and real-time video
-- Problem solving and algorithm practice on LeetCode
